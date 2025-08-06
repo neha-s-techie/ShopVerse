@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ShopVerse/static/css/main.963b7404.css",
+    "main.js": "/ShopVerse/static/js/main.1fdfce4b.js",
+    "index.html": "/ShopVerse/index.html",
+    "main.963b7404.css.map": "/ShopVerse/static/css/main.963b7404.css.map",
+    "main.1fdfce4b.js.map": "/ShopVerse/static/js/main.1fdfce4b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.963b7404.css",
+    "static/js/main.1fdfce4b.js"
+  ]
+}
